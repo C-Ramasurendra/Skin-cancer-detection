@@ -1,0 +1,55 @@
+# ── Models (too large for GitHub) ────────────────────────────
+models/*.keras
+models/*.h5
+models/*.pb
+
+# ── Dataset (download from Kaggle separately) ─────────────────
+data/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+*.whl
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs and outputs ──────────────────────────────────────────
+logs/
+*.log
+*.csv
+gradcam_output.png
+
+# ── Keep results JSON files (small, useful for comparison) ────
+!models/results_efficientnet.json
+!models/results_densenet.json
+!models/results_mobilenet.json

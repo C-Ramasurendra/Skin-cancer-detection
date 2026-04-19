@@ -1,0 +1,15 @@
+{
+  "model": "EfficientNetB0",
+  "threshold_f1": 0.56,
+  "threshold_clinical": 0.85,
+  "roc_auc": 0.9984,
+  "f1": 0.9834,
+  "sensitivity": 0.9871,
+  "specificity": 0.9797,
+  "precision": 0.9798,
+  "train_test_auc_gap": -0.0214,
+  "tp": 534,
+  "tn": 530,
+  "fp": 11,
+  "fn": 7
+}

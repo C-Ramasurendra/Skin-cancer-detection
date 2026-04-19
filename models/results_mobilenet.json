@@ -1,0 +1,16 @@
+{
+  "model": "MobileNetV2",
+  "threshold_f1": 0.5,
+  "threshold_clinical": 0.88,
+  "threshold": 0.5,
+  "roc_auc": 0.9992,
+  "f1": 0.9832,
+  "sensitivity": 0.9723,
+  "specificity": 0.9945,
+  "precision": 0.9943,
+  "train_test_auc_gap": -0.003,
+  "tp": 526,
+  "tn": 538,
+  "fp": 3,
+  "fn": 15
+}

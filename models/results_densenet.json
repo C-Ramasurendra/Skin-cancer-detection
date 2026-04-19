@@ -1,0 +1,16 @@
+{
+  "model": "DenseNet121",
+  "threshold_f1": 0.47,
+  "threshold_clinical": 0.7,
+  "threshold": 0.47,
+  "roc_auc": 0.9974,
+  "f1": 0.9729,
+  "sensitivity": 0.963,
+  "specificity": 0.9834,
+  "precision": 0.983,
+  "train_test_auc_gap": -0.0143,
+  "tp": 521,
+  "tn": 532,
+  "fp": 9,
+  "fn": 20
+}
